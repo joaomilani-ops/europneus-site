@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EuroPneus Auto Center | Pneus e serviços em Votuporanga</title>
+<meta name="description" content="Pneus multimarcas, alinhamento, balanceamento, mecânica, freios e ar-condicionado em Votuporanga – SP.">
+<style>
+:root{--a:#ffcc00;--p:#18181a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:var(--p)}
+a{text-decoration:none;color:inherit}
+.w{max-width:1180px;margin:auto;padding:0 24px}
+header{background:var(--p);color:#fff;position:sticky;top:0;z-index:2}
+header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;min-height:78px}
+header img{mix-blend-mode:lighten;width:300px;max-width:75vw;display:block}
+nav{display:flex;gap:36px;font-weight:600;font-size:1.1rem}
+nav a{padding:8px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus{border-color:var(--a)}
+.hero{position:relative;background:var(--p) url(img/oficina.jpg) right center/62% 100% no-repeat;min-height:430px;display:flex;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 auto 0 0;width:53%;background:var(--a);clip-path:polygon(0 0,100% 0,72% 100%,0 100%)}
+.hero:after{content:"";position:absolute;inset:0 auto 0 0;width:calc(53% - 5px);background:var(--p);clip-path:polygon(0 0,100% 0,72% 100%,0 100%)}
+.hero .w{position:relative;z-index:1;width:100%;align-self:center;color:#fff;padding-top:40px;padding-bottom:40px}
+h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;font-style:italic;max-width:11.5em;border-left:5px solid var(--a);padding-left:22px}
+h1 span{color:var(--a);display:block}
+.botoes{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+.b{display:inline-flex;align-items:center;padding:15px 30px;border-radius:10px;font-weight:700;border:2px solid #fff}
+.b.y{background:var(--a);border-color:var(--a);color:var(--p)}
+section{padding:36px 0}
+h2{text-align:center;font-size:2.1rem;margin-bottom:28px;display:flex;align-items:center;justify-content:center;gap:24px}
+h2:before,h2:after{content:"";height:3px;width:160px;max-width:12vw;background:var(--a)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.c{background:var(--p);color:#fff;border-radius:12px;padding:22px 14px;text-align:center;font-weight:700;font-size:1.2rem}
+.c svg{width:90px;height:84px;display:block;margin:0 auto 10px;fill:none;stroke:var(--a);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+footer{background:var(--p);color:#fff;text-align:center;padding:24px;font-size:1.1rem;border-left:min(12vw,150px) solid var(--a)}
+@media(max-width:760px){
+header .w{justify-content:center;padding-top:10px}nav{gap:22px;font-size:1rem}
+.hero{background-size:100% 230px;background-position:top;padding-top:230px}
+.hero:before,.hero:after{display:none}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a href="#inicio"><img src="img/logo.png" alt="EuroPneus Auto Center"></a>
+<nav><a href="#inicio">Início</a><a href="#pneus">Pneus</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main>
+<div class="hero" id="inicio"><div class="w">
+<h1>Pneus e serviços automotivos em <span>Votuporanga</span></h1>
+<div class="botoes">
+<a class="b y" href="#servicos">Ver serviços ›</a>
+<a class="b" id="zap" target="_blank" rel="noopener">Orçamento pelo WhatsApp</a>
+</div></div></div>
+<section id="servicos"><div class="w">
+<h2>Nossos serviços</h2>
+<div class="g">
+<div class="c" id="pneus"><svg viewBox="0 0 90 84" aria-hidden="true"><ellipse cx="55" cy="42" rx="22" ry="37"/><ellipse cx="55" cy="42" rx="10" ry="21"/><path d="M55 5H35C22 5 13 22 13 42s9 37 22 37h20M17 26l14 6M14 44l17 5M18 61l15 5"/></svg>Pneus<br>multimarcas</div>
+<div class="c"><svg viewBox="0 0 90 84" aria-hidden="true"><path d="M22 14h46M30 7l-8 7 8 7M60 7l8 7-8 7M22 56h18M50 56h18"/><circle cx="45" cy="56" r="5"/><rect x="6" y="36" width="16" height="40" rx="5"/><rect x="68" y="36" width="16" height="40" rx="5"/></svg>Alinhamento e<br>balanceamento</div>
+<div class="c"><svg viewBox="0 0 90 84" aria-hidden="true"><path d="M25 70l36-37c12 3 21-7 17-18l-10 10-9-9 10-10C57 3 48 14 52 25L15 61c-5 6 3 15 10 9zM15 10l-6 8 10 12h7l39 40c7 6 15-3 9-9L35 22v-7z"/></svg>Mecânica<br>e revisão</div>
+<div class="c"><svg viewBox="0 0 90 84" aria-hidden="true"><circle cx="34" cy="44" r="29"/><circle cx="34" cy="44" r="10"/><path d="M34 6c22 0 36 12 38 30l-11 2c-3-14-12-21-27-21M69 50v30M56 57l26 16M82 57L56 73"/></svg>Freios e<br>ar-condicionado</div>
+</div></div></section>
+</main>
+<footer id="contato"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Paulo+3195+Votuporanga+SP">📍 Rua São Paulo, 3195 • Votuporanga – SP</a></footer>
+<script>
+// Número do WhatsApp: 55 + DDD + número, só dígitos
+const WHATSAPP = "";
+const z = document.getElementById("zap");
+if (WHATSAPP) z.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Olá! Gostaria de um orçamento.");
+else z.href = "#contato";
+</script>
+</body>
+</html>
